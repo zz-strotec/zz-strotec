@@ -20,8 +20,20 @@
     "  · 首頁只顯示最新 4 則未過期項目；其餘一律在 News 頁面呈現。",
     "  · 寧可少而可信 — 只有 2~3 則可查證的新聞時，就只放 2~3 則，不要用模糊來源湊數。"
   ],
-  "updated": "2026-11-18",
+  "updated": "2026-11-26",
   "items": [
+    {
+      "title": "USTR Makes Determinations and Proposes Actions in 14 Section 301 Investigations Relating to Structural Excess Capacity",
+      "title_zh": "USTR 公布 14 國結構性產能過剩 301 調查結果，擬對台最高 15%",
+      "title_ko": "USTR, 14개국 구조적 과잉생산 301조 조사 결과 발표, 대만 최대 15% 제안",
+      "source": "USTR (Office of the U.S. Trade Representative)",
+      "published": "2026-11-25",
+      "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural",
+      "market": "Taiwan / USA",
+      "summary": "USTR proposes tariffs of up to 15% on goods of Taiwan, net of MFN rates and existing Section 301 tariffs, with exemptions for certain products. Japan, Korea and Switzerland are proposed at up to 15%, the EU at 15%, Vietnam up to 35% and India up to 25%. This is a proposal for public comment, not a rate in force: comments are due 5 January 2027 and hearings begin 25 January 2027.",
+      "summary_zh": "USTR 提議對台灣貨品課徵最高 15%，扣除 MFN 與現行 301 條款關稅後計算，部分商品豁免。日本、韓國、瑞士同為最高 15%，歐盟 15%，越南最高 35%，印度最高 25%。目前僅為徵詢意見的提案，尚未生效：意見徵詢至 2027 年 1 月 5 日，1 月 25 日起舉行公聽會。",
+      "summary_ko": "USTR는 대만산 제품에 MFN 세율과 기존 301조 관세를 차감한 최대 15% 관세를 제안했으며 일부 품목은 면제. 일본·한국·스위스는 최대 15%, EU 15%, 베트남 최대 35%, 인도 최대 25%. 의견 수렴용 제안으로 아직 발효되지 않았으며, 의견 접수는 2027년 1월 5일까지, 공청회는 1월 25일부터."
+    },
     {
       "title": "Machinery exports surpass NT$1tn in the first ten months",
       "title_zh": "機械出口前10月突破新台幣 1 兆元",
@@ -94,18 +106,6 @@
       "summary": "The industry association's primary source for monthly machine tool and component trade data — the underlying figures behind most press coverage. Updated monthly.",
       "summary_zh": "工具機公會官方統計專區，每月發布工具機與關鍵零組件進出口速報，是多數媒體報導所引用的原始數據來源。",
       "summary_ko": "공작기계 협회 공식 통계 페이지. 월간 수출입 속보를 발표하며, 대부분 언론 보도의 원출처."
-    },
-    {
-      "title": "Fact Sheet on U.S.-Taiwan Agreement on Reciprocal Trade",
-      "title_zh": "美台對等貿易協定 — USTR 官方說明",
-      "title_ko": "미국-대만 상호무역협정 팩트시트 (USTR)",
-      "source": "USTR (Office of the U.S. Trade Representative)",
-      "published": "2026-02-12",
-      "url": "https://ustr.gov/about/policy-offices/press-office/fact-sheets/2026/february/fact-sheet-us-taiwan-agreement-reciprocal-trade",
-      "market": "USA",
-      "summary": "Official US text of the reciprocal trade agreement: the US applies the higher of its MFN rate or 15% to Taiwanese goods. Buyers should confirm the actual duty against their own HS code.",
-      "summary_zh": "美方官方文本：對台灣輸美貨品採「MFN 稅率與 15% 取其高」。實際稅率仍須依各自 HS Code 查核，切勿直接假設一律 15%。",
-      "summary_ko": "미국 공식 문서: 대만산 제품에 MFN 세율과 15% 중 높은 쪽을 적용. 실제 관세율은 HS 코드별로 반드시 확인 필요."
     }
   ]
 }
