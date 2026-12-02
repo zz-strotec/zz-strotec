@@ -450,6 +450,9 @@ ${CONSENT_DEFAULTS}
 <title>${t} | Z&amp;Z STROTEC</title>
 <meta name="description" content="${d}">
 <link rel="canonical" href="${url}">
+<link rel="icon" href="${BASE}favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="48x48" href="${BASE}favicon-48x48.png">
+<link rel="apple-touch-icon" sizes="180x180" href="${BASE}apple-touch-icon.png">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta property="og:type" content="article">
 <meta property="og:title" content="${t}">
