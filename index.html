@@ -16519,22 +16519,22 @@ const NEWS_HOME_MAX = 4;        // home shows at most this many current items
 // Last-resort copy, used only if news.json cannot be loaded (e.g. the page is
 // opened straight from the filesystem). Keep in sync with the top of news.json.
 const NEWS_FALLBACK = [
-  { title: 'USTR Makes Determinations and Proposes Actions in 14 Section 301 Investigations Relating to Structural Excess Capacity',
-    title_zh: 'USTR 公布 14 國結構性產能過剩 301 調查結果，擬對台最高 15%',
-    title_ko: 'USTR, 14개국 구조적 과잉생산 301조 조사 결과 발표, 대만 최대 15% 제안',
-    source: 'USTR (Office of the U.S. Trade Representative)', published: '2026-11-25', market: 'Taiwan / USA',
-    url: 'https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural',
-    summary: 'USTR proposes tariffs of up to 15% on goods of Taiwan, net of MFN rates and existing Section 301 tariffs, with exemptions for certain products. Proposal only: comments due 5 January 2027, hearings from 25 January 2027.',
-    summary_zh: 'USTR 提議對台灣貨品課徵最高 15%，扣除 MFN 與現行 301 條款關稅後計算，部分商品豁免。僅為提案：意見徵詢至 2027 年 1 月 5 日，1 月 25 日起公聽會。',
-    summary_ko: 'USTR는 대만산 제품에 MFN 세율과 기존 301조 관세를 차감한 최대 15% 관세를 제안, 일부 품목 면제. 제안 단계로 의견 접수는 2027년 1월 5일까지, 공청회는 1월 25일부터.' },
-  { title: 'Machinery exports surpass NT$1tn in the first ten months',
-    title_zh: '機械出口前10月突破新台幣 1 兆元',
-    title_ko: '기계 수출, 1~10월 누계 1조 대만달러 돌파',
-    source: 'Taipei Times（引用臺灣機械工業同業公會 TAMI）', published: '2026-11-11', market: 'Taiwan',
-    url: 'https://www.taipeitimes.com/News/biz/archives/2026/11/11/2003867508',
-    summary: 'October machinery exports were US$3.593bn (+35% YoY), the 21st straight month of growth; the ten-month total was US$31.572bn (+21.8%). Machine tools grew 18.5% to US$167m in October.',
-    summary_zh: '10月機械出口 35.93 億美元、年增 35%，連續第 21 個月正成長；前10月累計 315.72 億美元、年增 21.8%。其中工具機10月成長 18.5% 至 1.67 億美元。',
-    summary_ko: '10월 기계 수출 35.93억 달러(+35%)로 21개월 연속 플러스 성장, 1~10월 누계 315.72억 달러(+21.8%). 공작기계는 10월 1.67억 달러(+18.5%).' }
+  { title: 'Machinery exports hit a monthly record in November, surpassing 2022 full-year peak',
+    title_zh: '機械出口11月創單月新高，前11月提前超越2022年全年紀錄',
+    title_ko: '기계 수출 11월 월간 사상 최고, 1~11월 누계로 2022년 연간 기록 경신',
+    source: '中央社 CNA（引用臺灣機械工業同業公會 TAMI）', published: '2026-12-10', market: 'Taiwan',
+    url: 'https://www.cna.com.tw/news/afe/202612100182.aspx',
+    summary: 'November machinery exports reached a monthly record of US$3.853bn (+30.5% YoY), 22 straight months of growth; the 11-month total of US$35.429bn (+22.7%) already topped 2022\'s full-year peak of US$34.7bn.',
+    summary_zh: '11月機械出口 38.53 億美元、年增 30.5%，創單月新高並連 22 個月正成長；前 11 月累計 354.29 億美元、年增 22.7%，提前超越 2022 年全年 347 億美元紀錄。',
+    summary_ko: '11월 기계 수출 38.53억 달러(+30.5%)로 월간 사상 최고 및 22개월 연속 성장. 1~11월 누계 354.29억 달러(+22.7%)로 2022년 연간 기록(347억 달러) 조기 돌파.' },
+  { title: 'November machine tool exports rise 16.59% YoY; 11-month cumulative turns positive as components stay strong',
+    title_zh: '11月工具機出口年增 16.59% 累計轉正，關鍵零組件續維持雙位數成長',
+    title_ko: '11월 공작기계 수출 전년 대비 16.59% 증가해 누계 플러스 전환, 핵심부품은 두 자릿수 성장 유지',
+    source: 'TMBA 台灣工具機暨零組件工業同業公會', published: '2026-12-10', market: 'Taiwan',
+    url: 'https://www.tmba.org.tw/zh-TW/news/traditionandbusiness/2617',
+    summary: 'November complete machine tool exports reached US$192m (+16.59% YoY) and Jan-Nov turned positive at US$1.851bn (+1.3%). Key components grew 20.3% YoY to US$167m in November and 15.1% to US$1.590bn for 11 months.',
+    summary_zh: '11月工具機整機出口 1.92 億美元、年增 16.59%，前 11 月累計 18.51 億美元（年增 1.3%）轉正；關鍵零組件 11 月 1.67 億美元、年增 20.3%，累計 15.90 億美元、年增 15.1%。',
+    summary_ko: '11월 공작기계 완성기 수출 1.92억 달러(+16.59%), 1~11월 누계 18.51억 달러(+1.3%)로 플러스 전환. 핵심부품은 11월 1.67억 달러(+20.3%), 누계 15.90억 달러(+15.1%).' }
 ];
 
 let _newsItems = null;   // cached parsed items

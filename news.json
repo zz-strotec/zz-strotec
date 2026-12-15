@@ -20,8 +20,44 @@
     "  · 首頁只顯示最新 4 則未過期項目；其餘一律在 News 頁面呈現。",
     "  · 寧可少而可信 — 只有 2~3 則可查證的新聞時，就只放 2~3 則，不要用模糊來源湊數。"
   ],
-  "updated": "2026-11-26",
+  "updated": "2026-12-15",
   "items": [
+    {
+      "title": "Machinery exports hit a monthly record in November, surpassing 2022 full-year peak",
+      "title_zh": "機械出口11月創單月新高，前11月提前超越2022年全年紀錄",
+      "title_ko": "기계 수출 11월 월간 사상 최고, 1~11월 누계로 2022년 연간 기록 경신",
+      "source": "中央社 CNA（引用臺灣機械工業同業公會 TAMI）",
+      "published": "2026-12-10",
+      "market": "Taiwan",
+      "url": "https://www.cna.com.tw/news/afe/202612100182.aspx",
+      "summary": "On the machinery association's definition, November machinery exports reached a monthly record of US$3.853bn, up 7.2% from October and 30.5% year on year (NT$126.152bn, +38%), marking 22 straight months of growth. January-November exports hit US$35.429bn (+22.7%, or NT$1.129tn, +25.8%), already topping 2022's full-year peak of US$34.7bn. Electronic equipment rose 41% to US$850m and controllers surged 79.7%. Top three markets were the US (26.5%), China (21.5%) and Singapore (7.3%). TAMI noted machine tools remain pressured by the NTD's smaller depreciation relative to the yen and won.",
+      "summary_zh": "依機械公會統計範圍，11月機械出口 38.53 億美元，月增 7.2%、年增 30.5%（折合新台幣 1,261.52 億元、年增 38%），創單月新高並連續第 22 個月正成長。1至11月累計 354.29 億美元、年增 22.7%（新台幣 1 兆 1,293.41 億元、年增 25.8%），已提前超越 2022 年全年 347 億美元紀錄。受惠 AI 與半導體需求，電子設備 11 月出口 8.5 億美元、年增 41%，控制器大增 79.7%。前三大市場為美國（26.5%）、中國大陸（21.5%）及新加坡（7.3%）。公會重申新台幣貶幅不及日圓與韓元，持續影響工具機出口競爭力。",
+      "summary_ko": "기계 협회 기준 11월 기계 수출은 38.53억 달러로 전월 대비 7.2%, 전년 대비 30.5% 증가(대만달러 1,261.52억, +38%)하며 월간 최고치를 경신, 22개월 연속 성장. 1~11월 누계는 354.29억 달러(+22.7%, 대만달러 1조 1,293.41억, +25.8%)로 2022년 연간 기록(347억 달러)을 조기 돌파. 전자장비는 8.5억 달러(+41%), 제어기는 79.7% 급증. 상위 3대 시장은 미국(26.5%), 중국(21.5%), 싱가포르(7.3%). 협회는 대만달러 절하폭이 엔화·원화에 못 미쳐 공작기계 경쟁력에 부담이 지속된다고 지적."
+    },
+    {
+      "title": "November machine tool exports rise 16.59% YoY; 11-month cumulative turns positive as components stay strong",
+      "title_zh": "11月工具機出口年增 16.59% 累計轉正，關鍵零組件續維持雙位數成長",
+      "title_ko": "11월 공작기계 수출 전년 대비 16.59% 증가해 누계 플러스 전환, 핵심부품은 두 자릿수 성장 유지",
+      "source": "TMBA 台灣工具機暨零組件工業同業公會",
+      "published": "2026-12-10",
+      "market": "Taiwan",
+      "url": "https://www.tmba.org.tw/zh-TW/news/traditionandbusiness/2617",
+      "summary": "November complete machine tool exports reached US$192m (+15.6% MoM, +16.59% YoY), with metal-cutting machines at about US$159m (+19.0% MoM) and metal-forming at US$33.92m (+2.0% MoM). January-November complete exports turned positive at US$1.851bn (+1.3% YoY): metal-cutting US$1.509bn (-0.2%) and metal-forming US$343m (+8.6%). Key components grew 5.4% MoM and 20.3% YoY to US$167m in November, reaching US$1.590bn (+15.1%) for the 11 months. Top machine tool destinations were China (incl. Hong Kong), the US, India, Vietnam and Thailand, with Malaysia, Vietnam, Germany and India showing notable momentum.",
+      "summary_zh": "11月工具機整機出口 1.92 億美元，月增 15.6%、年增 16.59%，其中金屬切削約 1.59 億美元（月增 19.0%）、金屬成型約 3,392 萬美元（月增 2.0%）。1至11月累計 18.51 億美元、年增 1.3% 由負轉正：金屬切削 15.09 億美元（年減 0.2%）、金屬成型 3.43 億美元（年增 8.6%）。關鍵零組件 11 月出口 1.67 億美元，月增 5.4%、年增 20.3%，前 11 月累計 15.90 億美元、年增 15.1%。前五大整機出口市場為中國（含香港）、美國、印度、越南、泰國，並以馬來西亞、越南、德國及印度表現較亮眼。",
+      "summary_ko": "11월 공작기계 완성기 수출은 1.92억 달러로 전월 대비 15.6%, 전년 대비 16.59% 증가. 절삭기계 약 1.59억 달러(전월 대비 +19.0%), 성형기계 약 3,392만 달러(+2.0%). 1~11월 누계는 18.51억 달러(+1.3%)로 플러스 전환했으며 절삭 15.09억 달러(-0.2%), 성형 3.43억 달러(+8.6%). 핵심부품은 11월 1.67억 달러(전월 대비 +5.4%, 전년 대비 +20.3%), 누계 15.90억 달러(+15.1%). 완성기 상위 5대 시장은 중국(홍콩 포함), 미국, 인도, 베트남, 태국이며 말레이시아·베트남·독일·인도의 흐름이 두드러짐."
+    },
+    {
+      "title": "Taiwan exports extend record growth streak to 37 months, top US$800 billion",
+      "title_zh": "11月出口連37紅創歷年次高，前11月首度突破 8,000 億美元",
+      "title_ko": "11월 수출 37개월 연속 증가로 역대 2위, 1~11월 누계 사상 첫 8,000억 달러 돌파",
+      "source": "Focus Taiwan (CNA)（引用財政部）",
+      "published": "2026-12-09",
+      "market": "Taiwan",
+      "url": "https://focustaiwan.tw/business/202612090019",
+      "summary": "Ministry of Finance data: November exports rose 44.8% year on year to US$92.73bn, the second-highest monthly total on record and a 37th straight month of growth. January-November exports reached US$851.02bn (+47.4%), crossing US$800bn for the first time in an 11-month period. On the ministry's classification, machinery exports grew 31.9% and electrical machinery 40.3% in November. Shipments to the US hit a monthly record of US$33.01bn (+35.2%), China and Hong Kong rose 22.8% to US$19.91bn, and ASEAN jumped 69.8% to US$16.90bn; Europe (+51.3%) and Japan (+34.2%) also set monthly highs.",
+      "summary_zh": "財政部統計：11月出口 927.3 億美元、年增 44.8%，創歷年單月次高並連續 37 個月正成長；1至11月累計 8,510.2 億美元、年增 47.4%，首度於前 11 月突破 8,000 億美元。依財政部貨品分類，11 月機械出口年增 31.9%、電機產品年增 40.3%。市場方面，對美國出口 330.1 億美元（年增 35.2%）創單月新高，中國與香港 199.1 億美元（年增 22.8%），東協 169.0 億美元（年增 69.8%）；對歐洲（+51.3%）與日本（+34.2%）亦創單月新高。",
+      "summary_ko": "재정부 통계: 11월 수출은 927.3억 달러로 전년 대비 44.8% 증가하며 역대 월간 2위, 37개월 연속 성장. 1~11월 누계는 8,510.2억 달러(+47.4%)로 11개월 기준 사상 첫 8,000억 달러 돌파. 재정부 분류 기준 11월 기계 수출은 31.9%, 전기기계는 40.3% 증가. 시장별로는 미국 330.1억 달러(+35.2%)로 월간 최고치, 중국·홍콩 199.1억 달러(+22.8%), 아세안 169.0억 달러(+69.8%), 유럽(+51.3%)과 일본(+34.2%)도 월간 최고치 기록."
+    },
     {
       "title": "USTR Makes Determinations and Proposes Actions in 14 Section 301 Investigations Relating to Structural Excess Capacity",
       "title_zh": "USTR 公布 14 國結構性產能過剩 301 調查結果，擬對台最高 15%",
@@ -33,54 +69,6 @@
       "summary": "USTR proposes tariffs of up to 15% on goods of Taiwan, net of MFN rates and existing Section 301 tariffs, with exemptions for certain products. Japan, Korea and Switzerland are proposed at up to 15%, the EU at 15%, Vietnam up to 35% and India up to 25%. This is a proposal for public comment, not a rate in force: comments are due 5 January 2027 and hearings begin 25 January 2027.",
       "summary_zh": "USTR 提議對台灣貨品課徵最高 15%，扣除 MFN 與現行 301 條款關稅後計算，部分商品豁免。日本、韓國、瑞士同為最高 15%，歐盟 15%，越南最高 35%，印度最高 25%。目前僅為徵詢意見的提案，尚未生效：意見徵詢至 2027 年 1 月 5 日，1 月 25 日起舉行公聽會。",
       "summary_ko": "USTR는 대만산 제품에 MFN 세율과 기존 301조 관세를 차감한 최대 15% 관세를 제안했으며 일부 품목은 면제. 일본·한국·스위스는 최대 15%, EU 15%, 베트남 최대 35%, 인도 최대 25%. 의견 수렴용 제안으로 아직 발효되지 않았으며, 의견 접수는 2027년 1월 5일까지, 공청회는 1월 25일부터."
-    },
-    {
-      "title": "Machinery exports surpass NT$1tn in the first ten months",
-      "title_zh": "機械出口前10月突破新台幣 1 兆元",
-      "title_ko": "기계 수출, 1~10월 누계 1조 대만달러 돌파",
-      "source": "Taipei Times（引用臺灣機械工業同業公會 TAMI）",
-      "published": "2026-11-11",
-      "market": "Taiwan",
-      "url": "https://www.taipeitimes.com/News/biz/archives/2026/11/11/2003867508",
-      "summary": "On the machinery association's definition, October machinery exports were US$3.593bn, up 35% year on year and the 21st straight month of growth. January-October machinery exports totalled US$31.572bn (+21.8%), or NT$1.003tn (+24.4%). Within that, machine tools grew 18.5% to US$167m in October but were 0.2% lower at US$1.659bn for the ten months. The US took US$8.292bn (26.3%) and China US$6.729bn (21.3%).",
-      "summary_zh": "依機械公會的統計範圍，10月機械出口 35.93 億美元、年增 35%，為連續第 21 個月正成長。1至10月累計 315.72 億美元、年增 21.8%，折合新台幣 1.003 兆元、年增 24.4%。其中工具機10月成長 18.5% 至 1.67 億美元，但前10月累計 16.59 億美元、年減 0.2%。市場方面美國 82.92 億美元占 26.3%、中國 67.29 億美元占 21.3%。",
-      "summary_ko": "기계 협회 기준 10월 기계 수출은 35.93억 달러로 전년 대비 35% 증가, 21개월 연속 플러스 성장. 1~10월 누계 315.72억 달러(+21.8%), 대만달러 기준 1조 30억 달러(+24.4%). 이 가운데 공작기계는 10월 1.67억 달러(+18.5%), 누계 16.59억 달러(-0.2%). 시장별로는 미국 82.92억 달러(26.3%), 중국 67.29억 달러(21.3%)."
-    },
-    {
-      "title": "Machine tool association: finished-machine exports flat, key components keep growing",
-      "title_zh": "工具機公會：整機出口持平，關鍵零組件續成長",
-      "title_ko": "공작기계 협회: 완성기 수출 보합, 핵심부품은 계속 성장",
-      "source": "中央社 CNA（引用台灣工具機暨零組件工業同業公會）",
-      "published": "2026-11-10",
-      "market": "Taiwan",
-      "url": "https://www.cna.com.tw/news/afe/202611100113.aspx",
-      "summary": "October machine tool exports were US$167m, up 18.49% year on year but down 0.5% from September; the January-October total of US$1.659bn was 0.2% below a year earlier. Key component exports reached US$158m in October (+27.4% YoY) and US$1.423bn for the ten months (+14.5%). The top machine tool destinations for the period were China (incl. Hong Kong), the US, India, Vietnam and Turkey.",
-      "summary_zh": "10月工具機整機出口 1.67 億美元，年增 18.49%、較9月微減 0.5%；1至10月累計 16.59 億美元，較去年同期微減 0.2%。關鍵零組件10月出口 1.58 億美元、年增 27.4%，累計 14.23 億美元、年增 14.5%。整機出口市場前五名為中國（含香港）、美國、印度、越南、土耳其。",
-      "summary_ko": "10월 공작기계 완성기 수출 1.67억 달러로 전년 대비 18.49% 증가, 9월 대비 0.5% 감소. 1~10월 누계 16.59억 달러로 전년 대비 0.2% 감소. 핵심부품은 10월 1.58억 달러(+27.4%), 누계 14.23억 달러(+14.5%). 완성기 상위 시장은 중국(홍콩 포함), 미국, 인도, 베트남, 터키."
-    },
-    {
-      "title": "Machine tool exports: India and Vietnam rising, component demand stronger",
-      "title_zh": "工具機出口印度、越南市場崛起，零組件需求更旺",
-      "title_ko": "공작기계 수출, 인도·베트남 시장 부상…부품 수요는 더 강세",
-      "source": "自由財經 Liberty Times",
-      "published": "2026-11-10",
-      "market": "Taiwan / India / Vietnam",
-      "url": "https://ec.ltn.com.tw/article/breakingnews/5635529",
-      "summary": "The same October data broken down by type: metal-cutting machine tools about US$133m and metal-forming about US$33.27m for the month. Over January-October, metal cutting was about US$1.350bn (-1.8%) while metal forming reached US$309m (+7.4%). Key components rose 8.1% from September to US$158m, with the year-on-year gain reaching 27.4%.",
-      "summary_zh": "同一批10月數據的機種拆分：金屬切削工具機約 1.33 億美元，金屬成型約 3,327 萬美元。1至10月累計金屬切削約 13.50 億美元、年減 1.8%；金屬成型 3.09 億美元、年增 7.4%。關鍵零組件10月較9月成長 8.1% 至 1.58 億美元，年增幅達 27.4%。",
-      "summary_ko": "같은 10월 데이터의 기종별 내역: 절삭 공작기계 약 1.33억 달러, 성형 약 3,327만 달러. 1~10월 누계는 절삭 약 13.50억 달러(-1.8%), 성형 3.09억 달러(+7.4%). 핵심부품은 9월 대비 8.1% 늘어 1.58억 달러, 전년 대비 증가율은 27.4%."
-    },
-    {
-      "title": "October exports hit a record, up nearly 60% on AI demand",
-      "title_zh": "10月出口創歷史新高，AI 需求推動年增近六成",
-      "title_ko": "10월 수출 사상 최고, AI 수요로 60% 가까이 증가",
-      "source": "Focus Taiwan (CNA)（引用財政部）",
-      "published": "2026-11-09",
-      "market": "Taiwan",
-      "url": "https://focustaiwan.tw/business/202611090020",
-      "summary": "Ministry of Finance data: October exports were a record US$96.76bn, up 58.9% year on year, bringing the ten-month total to US$758.29bn (+47.7%). Machinery exports on the ministry's definition rose 35.5% to US$2.88bn for the month. The US took US$32.93bn (+55.9%, 34% of the month's exports), China and Hong Kong US$20.44bn (+42.9%) and ASEAN US$18.46bn (+83.8%).",
-      "summary_zh": "財政部統計：10月出口 967.6 億美元、年增 58.9%，創歷史新高；1至10月累計 7,582.9 億美元、年增 47.7%。依財政部的統計範圍，10月機械出口年增 35.5% 至 28.8 億美元。市場方面美國 329.3 億美元、年增 55.9%，占當月出口 34%；中國與香港 204.4 億美元、年增 42.9%；東協 184.6 億美元、年增 83.8%。",
-      "summary_ko": "재정부 통계: 10월 수출 967.6억 달러로 전년 대비 58.9% 증가해 사상 최고, 1~10월 누계 7,582.9억 달러(+47.7%). 재정부 기준 10월 기계 수출은 35.5% 늘어 28.8억 달러. 시장별로는 미국 329.3억 달러(+55.9%, 당월 수출의 34%), 중국·홍콩 204.4억 달러(+42.9%), 아세안 184.6억 달러(+83.8%)."
     },
     {
       "title": "H1 machine tool exports by destination: China 27.1%, US 16.0%; Vietnam and Germany up, Turkey and Brazil down",
